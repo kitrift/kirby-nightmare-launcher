@@ -1,0 +1,11 @@
+PUT_YOUR_GBA_ROM_HERE.txt
+
+Place your legally obtained Kirby: Nightmare in Dream Land GBA ROM in this "rom" folder.
+
+Supported images:
+  - A7KE (USA), A7KP (Europe), A7KJ (Japan) dumps;
+  - fan translations and ROM hacks with a "KIRBY: NIGHTMARE IN DREAM LAND" title
+    or the supported file size.
+
+The file name does not matter; the launcher auto-detects the best ROM.
+Only use a ROM you legally own. Do not share or distribute game images.
